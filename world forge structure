@@ -1,0 +1,29 @@
+WorldForge-Frontend/
+
+ public/
+
+ src/
+
+ components/
+
+Sidebar.jsx, Navbar.jsx, Dashboard.jsx, WorldPreview.jsx, ActionInput.jsx, SimulationControls.jsx
+ pages/
+
+Home.jsx, Simulation.jsx, History.jsx, Settings.jsx
+ services/
+
+api.js
+ App.jsx
+
+ main.jsx
+
+ index.css
+
+
+ package.json
+
+ index.html
+
+ README.md
+
+ .gitignore
